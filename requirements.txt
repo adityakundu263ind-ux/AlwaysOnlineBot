@@ -1,0 +1,4 @@
+mcstatus
+websocket-client
+mcipc
+bedrockprotopy
